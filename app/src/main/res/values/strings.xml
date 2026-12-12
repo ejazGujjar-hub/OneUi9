@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OneShade 9</string>
+    <string name="accessibility_desc">Keeps Control Center active like a system panel and enables 1-tap Screen Lock without disabling fingerprint unlock.</string>
+</resources>
